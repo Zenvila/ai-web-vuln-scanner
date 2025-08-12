@@ -1,0 +1,9 @@
+# Sample credentials for testing
+# Format: username:password
+admin:admin
+admin:password
+admin:123456
+user:user
+test:test
+guest:guest
+demo:demo

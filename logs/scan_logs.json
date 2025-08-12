@@ -1,0 +1,718 @@
+2025-08-05 19:34:55,872 - INFO - Creating new Random Forest model...
+2025-08-05 19:34:55,872 - INFO - Creating new TF-IDF vectorizer...
+2025-08-05 19:34:55,891 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.10.13:5000
+2025-08-05 19:34:55,891 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-05 19:34:55,893 - INFO -  * Restarting with stat
+2025-08-05 19:34:58,384 - INFO - Creating new Random Forest model...
+2025-08-05 19:34:58,384 - INFO - Creating new TF-IDF vectorizer...
+2025-08-05 19:34:58,402 - WARNING -  * Debugger is active!
+2025-08-05 19:34:58,406 - INFO -  * Debugger PIN: 489-523-996
+2025-08-05 19:35:24,483 - ERROR - 192.168.10.13 - - [05/Aug/2025 19:35:24] code 400, message Bad request version ('2ÁÇ¢[#\x07#B\x9aÑe+à\x906|G')
+2025-08-05 19:35:24,484 - INFO - 192.168.10.13 - - [05/Aug/2025 19:35:24] "[31m[1m\x16\x03\x01\x06 \x01\x00\x06\x9c\x03\x036\x8agm¶\x97ÓØ\x04ï{À|°Pòlz#8ÛÄ\x89\x13\x1cgíü³H\x0bú ¾øÉÛêiZ\x91\x8a\x02n¦ÌÞg%M\x1cG\x86x\x00í\x0fÐ·J\x11¼ñÚ\x10\x00 JJ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x063\x8a\x8a\x00\x00\x00\x1b\x00\x03\x02\x00\x02\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00-\x00\x02\x01\x01\x003\x04ï\x04íZZ\x00\x01\x00\x11ì\x04Àa(.M<\x1cÆÀNõ\x02,k¡\x0e\x9b\x8aÃ6\x88nIVÊý\x03\x09i5\x8ak\x05^e¼¸\x1aLw×\x11¨ä\x89q©g²+E\x13\x82±8Z\x16~mö\x8cmÖ\x98\x0c\x1c\x81@p$\x8f¶\x0dºñ\x8d5U\x98Gh{Y²'ÎÔrÐ"\x9ew\x0b2ÁÇ¢[#\x07#B\x9aÑe+à\x906|G[0m" 400 -
+2025-08-05 19:35:24,485 - ERROR - 192.168.10.13 - - [05/Aug/2025 19:35:24] code 400, message Bad request version ('\x02h2\x08http/1.1\x00\x1b\x00\x03\x02\x00\x02DÍ\x00\x05\x00\x03\x02h2ÿ\x01\x00\x01\x00\x00')
+2025-08-05 19:35:24,486 - INFO - 192.168.10.13 - - [05/Aug/2025 19:35:24] "[31m[1m\x16\x03\x01\x06À\x01\x00\x06¼\x03\x03\\Og\x12Ý·PÆ\x05s4B\x8eÉz\x11ã\x9b\x9aÅ\x8b\x9a,5d¡Þ\x09Ü\x8ev= \x05\x19¥óh\x9b\x83dº!\x92\x0f\x02CÎµ3Ô3\x82Á¡*w\x9f§Ç²ìÎÁ\x0f\x00 ªª\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06SÊÊ\x00\x00\x00\x0b\x00\x02\x01\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00\x1b\x00\x03\x02\x00\x02DÍ\x00\x05\x00\x03\x02h2ÿ\x01\x00\x01\x00\x00[0m" 400 -
+2025-08-05 19:35:27,093 - INFO - 192.168.10.13 - - [05/Aug/2025 19:35:27] "GET / HTTP/1.1" 200 -
+2025-08-05 19:35:27,134 - INFO - 192.168.10.13 - - [05/Aug/2025 19:35:27] "GET /static/script.js HTTP/1.1" 200 -
+2025-08-05 19:35:27,967 - INFO - 192.168.10.13 - - [05/Aug/2025 19:35:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-05 19:36:01,251 - INFO - Starting scan for: https://flexstudent.nu.edu.pk/Login
+2025-08-05 19:36:01,254 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:01] "POST /scan HTTP/1.1" 200 -
+2025-08-05 19:36:03,296 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:03] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:05,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:05] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:07,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:07] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:09,290 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:09] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:11,298 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:11] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:13,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:13] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:15,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:15] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:17,290 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:17] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:19,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:19] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:21,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:21] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:23,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:23] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:25,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:25] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:27,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:27] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:29,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:29] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:31,290 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:31] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:33,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:33] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:35,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:35] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:37,295 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:37] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:39,290 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:39] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:41,290 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:41] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:43,290 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:43] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:45,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:45] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:47,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:47] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:49,290 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:49] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:51,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:51] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:53,290 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:53] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:55,290 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:55] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:57,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:57] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:36:59,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:36:59] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:01,290 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:01] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:03,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:03] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:05,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:05] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:07,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:07] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:09,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:09] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:11,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:11] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:13,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:13] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:15,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:15] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:17,296 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:17] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:19,290 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:19] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:21,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:21] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:23,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:23] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:25,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:25] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:27,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:27] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:29,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:29] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:31,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:31] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:33,294 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:33] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:35,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:35] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:37,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:37] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:39,296 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:39] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:41,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:41] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:43,324 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:43] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:45,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:45] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:47,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:47] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:49,295 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:49] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:51,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:51] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:53,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:53] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:55,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:55] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:57,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:57] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:37:59,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:37:59] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:01,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:01] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:03,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:03] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:05,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:05] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:07,295 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:07] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:09,295 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:09] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:11,295 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:11] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:13,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:13] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:15,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:15] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:17,295 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:17] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:19,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:19] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:21,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:21] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:23,287 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:23] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:25,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:25] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:27,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:27] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:29,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:29] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:31,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:31] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:33,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:33] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:35,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:35] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:37,289 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:37] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:39,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:39] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:41,294 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:41] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:43,295 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:43] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:45,294 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:45] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:47,297 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:47] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:49,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:49] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:51,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:51] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:53,297 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:53] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:55,294 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:55] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:57,296 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:57] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:38:59,296 - INFO - 192.168.10.13 - - [05/Aug/2025 19:38:59] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:01,296 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:01] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:03,294 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:03] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:05,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:05] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:07,301 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:07] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:09,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:09] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:11,297 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:11] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:13,294 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:13] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:15,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:15] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:17,296 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:17] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:19,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:19] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:21,297 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:21] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:23,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:23] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:25,290 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:25] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:27,295 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:27] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:29,292 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:29] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:31,297 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:31] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:33,293 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:33] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:35,291 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:35] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:37,305 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:37] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:39,296 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:39] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:41,294 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:41] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:43,295 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:43] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:45,295 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:45] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:47,294 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:47] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:49,297 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:49] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:39:51,297 - INFO - 192.168.10.13 - - [05/Aug/2025 19:39:51] "GET /scan/status/20250805_193601 HTTP/1.1" 200 -
+2025-08-05 19:47:27,203 - INFO - Creating new Random Forest model...
+2025-08-05 19:47:27,203 - INFO - Creating new TF-IDF vectorizer...
+2025-08-05 19:47:27,219 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.10.13:5000
+2025-08-05 19:47:27,219 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-05 19:47:27,220 - INFO -  * Restarting with stat
+2025-08-05 19:47:29,294 - INFO - Creating new Random Forest model...
+2025-08-05 19:47:29,294 - INFO - Creating new TF-IDF vectorizer...
+2025-08-05 19:47:29,311 - WARNING -  * Debugger is active!
+2025-08-05 19:47:29,312 - INFO -  * Debugger PIN: 489-523-996
+2025-08-05 19:47:36,461 - INFO - 192.168.10.13 - - [05/Aug/2025 19:47:36] "GET / HTTP/1.1" 200 -
+2025-08-05 19:47:36,489 - INFO - 192.168.10.13 - - [05/Aug/2025 19:47:36] "GET /static/script.js HTTP/1.1" 200 -
+2025-08-05 19:47:36,557 - INFO - 192.168.10.13 - - [05/Aug/2025 19:47:36] "GET /stats HTTP/1.1" 200 -
+2025-08-05 19:48:14,577 - INFO - 🚀 Starting scan for: https://flexstudent.nu.edu.pk/Login
+2025-08-05 19:48:14,578 - INFO - 🚀 Starting comprehensive scan for: https://flexstudent.nu.edu.pk/Login
+2025-08-05 19:48:14,579 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:14] "POST /scan HTTP/1.1" 200 -
+2025-08-05 19:48:14,579 - INFO - 📊 Progress 10%: 🔍 Starting port scan...
+2025-08-05 19:48:14,580 - INFO - Starting port scan for flexstudent.nu.edu.pk
+2025-08-05 19:48:16,141 - INFO - Open port found: 80 (HTTP)
+2025-08-05 19:48:16,592 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:16] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:16,771 - INFO - Open port found: 443 (HTTPS)
+2025-08-05 19:48:16,788 - INFO - Open port found: 3389 (RDP)
+2025-08-05 19:48:16,789 - INFO - Port scan completed for flexstudent.nu.edu.pk: 3 open ports found
+2025-08-05 19:48:16,790 - INFO - 📊 Progress 20%: ✅ Port scan completed. Found 3 open ports
+2025-08-05 19:48:16,790 - INFO - 📊 Progress 30%: 🤖 Starting AI-powered vulnerability analysis...
+2025-08-05 19:48:18,414 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:18,592 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:18] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:18,677 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:18,902 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:19,000 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:19,295 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:19,612 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:19,909 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:20,214 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:20,439 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:20,592 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:20] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:20,644 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:20,845 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:20,994 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:21,263 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:21,514 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:21,797 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:21,985 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:22,077 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:22,182 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:22,315 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:22,491 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:22,591 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:22] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:22,637 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:22,744 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:22,880 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:23,046 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:23,172 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:23,460 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:23,663 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:23,815 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:23,924 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:24,025 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:24,170 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:24,335 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:24,531 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:24,591 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:24] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:26,037 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:26,158 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:26,329 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:26,445 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:26,538 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:26,591 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:26] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:26,677 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:26,803 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:26,897 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:26,974 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:27,249 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:27,441 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:27,539 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:27,626 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:27,760 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:28,591 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:28] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:28,766 - ERROR - Prediction error: This RandomForestClassifier instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2025-08-05 19:48:28,767 - INFO - Scan completed for https://flexstudent.nu.edu.pk/Login: {'total_forms': 2, 'total_vulnerabilities': 0, 'sql_injection_count': 0, 'xss_count': 0, 'other_count': 0}
+2025-08-05 19:48:28,767 - INFO - 📊 Progress 50%: ✅ Vulnerability scan completed. Found 0 potential vulnerabilities
+2025-08-05 19:48:28,768 - INFO - 📊 Progress 60%: 🔐 Starting brute force testing...
+2025-08-05 19:48:29,535 - INFO - Found 2 login forms on https://flexstudent.nu.edu.pk/Login
+2025-08-05 19:48:30,595 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:30] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:32,588 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:32] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:34,591 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:34] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:36,588 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:36] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:38,589 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:38] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:40,593 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:40] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:42,591 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:42] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:44,593 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:44] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:46,591 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:46] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:48,591 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:48] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:50,593 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:50] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:52,591 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:52] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:54,596 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:54] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:56,594 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:56] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:48:58,590 - INFO - 192.168.10.13 - - [05/Aug/2025 19:48:58] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:49:00,592 - INFO - 192.168.10.13 - - [05/Aug/2025 19:49:00] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:49:02,593 - INFO - 192.168.10.13 - - [05/Aug/2025 19:49:02] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:49:04,587 - INFO - 192.168.10.13 - - [05/Aug/2025 19:49:04] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:49:06,591 - INFO - 192.168.10.13 - - [05/Aug/2025 19:49:06] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:49:08,594 - INFO - 192.168.10.13 - - [05/Aug/2025 19:49:08] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:49:10,327 - WARNING - Could not identify username/password fields in form 1
+2025-08-05 19:49:10,327 - INFO - Brute force scan completed: {'total_forms_tested': 2, 'successful_logins': 0, 'failed_attempts': 108, 'success_rate': '0.00%'}
+2025-08-05 19:49:10,328 - INFO - 📊 Progress 70%: ✅ Brute force testing completed. Tested 0 combinations
+2025-08-05 19:49:10,329 - INFO - 📊 Progress 75%: 🧠 Starting NLP pattern analysis...
+2025-08-05 19:49:10,333 - INFO - NLP pattern extraction completed: {'total_patterns_found': 4, 'vulnerability_types': [], 'risk_levels': {}, 'technologies_detected': [], 'recommendations': ['Implement input validation and sanitization', 'Use parameterized queries for database operations', 'Enable proper error handling and logging', 'Implement security headers (CSP, X-Frame-Options)', 'Regular security assessments recommended']}
+2025-08-05 19:49:10,334 - INFO - 📊 Progress 85%: ✅ NLP pattern analysis completed
+2025-08-05 19:49:10,334 - INFO - 📊 Progress 87%: 🤖 Starting AI analysis and recommendations...
+2025-08-05 19:49:10,335 - INFO - LLM analysis completed successfully
+2025-08-05 19:49:10,336 - INFO - 📊 Progress 95%: ✅ AI analysis completed
+2025-08-05 19:49:10,337 - INFO - 📊 Progress 98%: 📝 Generating comprehensive PDF report...
+2025-08-05 19:49:10,337 - ERROR - ❌ PDF generation error: PDFReportGenerator.generate_report() takes 3 positional arguments but 4 were given
+2025-08-05 19:49:10,338 - INFO - 🎉 Scan 20250805_194814 completed successfully!
+2025-08-05 19:49:10,592 - INFO - 192.168.10.13 - - [05/Aug/2025 19:49:10] "GET /scan/status/20250805_194814 HTTP/1.1" 200 -
+2025-08-05 19:49:10,654 - INFO - 192.168.10.13 - - [05/Aug/2025 19:49:10] "GET /stats HTTP/1.1" 200 -
+2025-08-05 20:07:01,294 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.10.13:5000
+2025-08-05 20:07:01,294 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-05 20:07:01,295 - INFO -  * Restarting with stat
+2025-08-05 20:07:03,840 - WARNING -  * Debugger is active!
+2025-08-05 20:07:03,840 - INFO -  * Debugger PIN: 489-523-996
+2025-08-05 20:07:23,807 - INFO - 192.168.10.13 - - [05/Aug/2025 20:07:23] "GET / HTTP/1.1" 200 -
+2025-08-05 20:07:23,841 - INFO - 192.168.10.13 - - [05/Aug/2025 20:07:23] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-08-05 20:07:23,921 - INFO - 192.168.10.13 - - [05/Aug/2025 20:07:23] "GET /stats HTTP/1.1" 200 -
+2025-08-05 20:07:40,381 - INFO - 🚀 Starting scan for: https://flexstudent.nu.edu.pk/Login
+2025-08-05 20:07:40,383 - INFO - 🚀 Starting comprehensive scan for: https://flexstudent.nu.edu.pk/Login
+2025-08-05 20:07:40,385 - INFO - 192.168.10.13 - - [05/Aug/2025 20:07:40] "POST /scan HTTP/1.1" 200 -
+2025-08-05 20:07:40,386 - INFO - 📊 Progress 10%: 🔍 Starting port scan...
+2025-08-05 20:07:40,387 - INFO - Starting port scan for flexstudent.nu.edu.pk
+2025-08-05 20:07:40,529 - INFO - Open port found: 80 (HTTP)
+2025-08-05 20:07:42,413 - INFO - 192.168.10.13 - - [05/Aug/2025 20:07:42] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:07:42,477 - INFO - Open port found: 443 (HTTPS)
+2025-08-05 20:07:42,481 - INFO - Open port found: 3389 (RDP)
+2025-08-05 20:07:42,483 - INFO - Port scan completed for flexstudent.nu.edu.pk: 3 open ports found
+2025-08-05 20:07:42,483 - INFO - 📊 Progress 20%: ✅ Port scan completed. Found 3 open ports
+2025-08-05 20:07:42,484 - INFO - 📊 Progress 30%: 🤖 Starting AI-powered vulnerability analysis...
+2025-08-05 20:07:42,484 - INFO - Starting expert-level vulnerability scan for https://flexstudent.nu.edu.pk/Login
+2025-08-05 20:07:44,005 - ERROR - Error accessing target URL: bad escape \C at position 7
+2025-08-05 20:07:44,006 - INFO - 📊 Progress 50%: ✅ Vulnerability scan completed. Found 0 potential vulnerabilities
+2025-08-05 20:07:44,007 - INFO - 📊 Progress 60%: 🔐 Starting brute force testing...
+2025-08-05 20:07:44,413 - INFO - 192.168.10.13 - - [05/Aug/2025 20:07:44] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:07:46,414 - INFO - 192.168.10.13 - - [05/Aug/2025 20:07:46] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:07:48,413 - INFO - 192.168.10.13 - - [05/Aug/2025 20:07:48] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:07:50,425 - INFO - 192.168.10.13 - - [05/Aug/2025 20:07:50] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:07:50,430 - INFO - Found 2 login forms on https://flexstudent.nu.edu.pk/Login
+2025-08-05 20:07:52,414 - INFO - 192.168.10.13 - - [05/Aug/2025 20:07:52] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:07:54,415 - INFO - 192.168.10.13 - - [05/Aug/2025 20:07:54] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:07:56,412 - INFO - 192.168.10.13 - - [05/Aug/2025 20:07:56] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:07:58,414 - INFO - 192.168.10.13 - - [05/Aug/2025 20:07:58] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:00,413 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:00] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:02,414 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:02] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:04,437 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:04] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:06,415 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:06] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:08,416 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:08] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:10,415 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:10] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:12,416 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:12] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:14,415 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:14] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:16,417 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:16] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:18,416 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:18] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:20,414 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:20] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:22,416 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:22] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:24,414 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:24] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:26,417 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:26] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:28,414 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:28] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:30,417 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:30] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:32,415 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:32] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:32,480 - WARNING - Could not identify username/password fields in form 1
+2025-08-05 20:08:32,480 - INFO - Brute force scan completed: {'total_forms_tested': 2, 'successful_logins': 0, 'failed_attempts': 108, 'success_rate': '0.00%'}
+2025-08-05 20:08:32,481 - INFO - 📊 Progress 70%: ✅ Brute force testing completed. Tested 0 combinations
+2025-08-05 20:08:32,482 - INFO - 📊 Progress 75%: 🧠 Starting NLP pattern analysis...
+2025-08-05 20:08:32,486 - INFO - NLP pattern extraction completed: {'total_patterns_found': 4, 'vulnerability_types': [], 'risk_levels': {}, 'technologies_detected': [], 'recommendations': ['Implement input validation and sanitization', 'Use parameterized queries for database operations', 'Enable proper error handling and logging', 'Implement security headers (CSP, X-Frame-Options)', 'Regular security assessments recommended']}
+2025-08-05 20:08:32,487 - INFO - 📊 Progress 85%: ✅ NLP pattern analysis completed
+2025-08-05 20:08:32,487 - INFO - 📊 Progress 87%: 🤖 Starting AI analysis and recommendations...
+2025-08-05 20:08:32,488 - INFO - LLM analysis completed successfully
+2025-08-05 20:08:32,489 - INFO - 📊 Progress 95%: ✅ AI analysis completed
+2025-08-05 20:08:32,489 - INFO - 📊 Progress 98%: 📝 Generating comprehensive PDF report...
+2025-08-05 20:08:32,712 - INFO - PDF report generated: reports/vulnerability_report_20250805_200740_20250805_200832.pdf
+2025-08-05 20:08:32,712 - INFO - 📊 Progress 100%: ✅ PDF report generated successfully
+2025-08-05 20:08:32,713 - INFO - 🎉 Scan 20250805_200740 completed successfully!
+2025-08-05 20:08:34,418 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:34] "GET /scan/status/20250805_200740 HTTP/1.1" 200 -
+2025-08-05 20:08:34,467 - INFO - 192.168.10.13 - - [05/Aug/2025 20:08:34] "GET /stats HTTP/1.1" 200 -
+2025-08-05 20:10:26,016 - INFO - 🚀 Starting scan for: https://owasp.org/www-project-juice-shop/
+2025-08-05 20:10:26,016 - INFO - 🚀 Starting comprehensive scan for: https://owasp.org/www-project-juice-shop/
+2025-08-05 20:10:26,017 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:26] "POST /scan HTTP/1.1" 200 -
+2025-08-05 20:10:26,017 - INFO - 📊 Progress 10%: 🔍 Starting port scan...
+2025-08-05 20:10:26,018 - INFO - Starting port scan for owasp.org
+2025-08-05 20:10:26,105 - INFO - Open port found: 8443 (HTTPS Alt)
+2025-08-05 20:10:26,109 - INFO - Open port found: 8080 (HTTP Proxy)
+2025-08-05 20:10:26,352 - INFO - Open port found: 443 (HTTPS)
+2025-08-05 20:10:26,362 - INFO - Open port found: 80 (HTTP)
+2025-08-05 20:10:28,026 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:28] "GET /scan/status/20250805_201026 HTTP/1.1" 200 -
+2025-08-05 20:10:28,032 - INFO - Port scan completed for owasp.org: 7 open ports found
+2025-08-05 20:10:28,032 - INFO - 📊 Progress 20%: ✅ Port scan completed. Found 7 open ports
+2025-08-05 20:10:28,032 - INFO - 📊 Progress 30%: 🤖 Starting AI-powered vulnerability analysis...
+2025-08-05 20:10:28,032 - INFO - Starting expert-level vulnerability scan for https://owasp.org/www-project-juice-shop/
+2025-08-05 20:10:28,777 - ERROR - Error accessing target URL: bad escape \C at position 7
+2025-08-05 20:10:28,778 - INFO - 📊 Progress 50%: ✅ Vulnerability scan completed. Found 0 potential vulnerabilities
+2025-08-05 20:10:28,778 - INFO - 📊 Progress 60%: 🔐 Starting brute force testing...
+2025-08-05 20:10:29,319 - INFO - Found 0 login forms on https://owasp.org/www-project-juice-shop/
+2025-08-05 20:10:29,319 - INFO - Brute force scan completed: {'total_forms_tested': 0, 'successful_logins': 0, 'failed_attempts': 0, 'success_rate': '0.00%'}
+2025-08-05 20:10:29,319 - INFO - 📊 Progress 70%: ✅ Brute force testing completed. Tested 0 combinations
+2025-08-05 20:10:29,319 - INFO - 📊 Progress 75%: 🧠 Starting NLP pattern analysis...
+2025-08-05 20:10:29,320 - INFO - NLP pattern extraction completed: {'total_patterns_found': 12, 'vulnerability_types': [], 'risk_levels': {}, 'technologies_detected': [], 'recommendations': ['Implement input validation and sanitization', 'Use parameterized queries for database operations', 'Enable proper error handling and logging', 'Implement security headers (CSP, X-Frame-Options)', 'Regular security assessments recommended']}
+2025-08-05 20:10:29,320 - INFO - 📊 Progress 85%: ✅ NLP pattern analysis completed
+2025-08-05 20:10:29,320 - INFO - 📊 Progress 87%: 🤖 Starting AI analysis and recommendations...
+2025-08-05 20:10:29,320 - INFO - LLM analysis completed successfully
+2025-08-05 20:10:29,320 - INFO - 📊 Progress 95%: ✅ AI analysis completed
+2025-08-05 20:10:29,321 - INFO - 📊 Progress 98%: 📝 Generating comprehensive PDF report...
+2025-08-05 20:10:29,390 - INFO - PDF report generated: reports/vulnerability_report_20250805_201026_20250805_201029.pdf
+2025-08-05 20:10:29,391 - INFO - 📊 Progress 100%: ✅ PDF report generated successfully
+2025-08-05 20:10:29,391 - INFO - 🎉 Scan 20250805_201026 completed successfully!
+2025-08-05 20:10:30,032 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:30] "GET /scan/status/20250805_201026 HTTP/1.1" 200 -
+2025-08-05 20:10:30,071 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:30] "GET /stats HTTP/1.1" 200 -
+2025-08-05 20:10:53,011 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:53] "GET / HTTP/1.1" 200 -
+2025-08-05 20:10:53,094 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:53] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-08-05 20:10:53,150 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:53] "GET /stats HTTP/1.1" 200 -
+2025-08-05 20:10:55,101 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:55] "GET / HTTP/1.1" 200 -
+2025-08-05 20:10:55,193 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:55] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-08-05 20:10:55,228 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:55] "GET /stats HTTP/1.1" 200 -
+2025-08-05 20:10:55,619 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:55] "GET / HTTP/1.1" 200 -
+2025-08-05 20:10:55,720 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:55] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-08-05 20:10:55,771 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:55] "GET /stats HTTP/1.1" 200 -
+2025-08-05 20:10:55,960 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:55] "GET / HTTP/1.1" 200 -
+2025-08-05 20:10:56,029 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:56] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-08-05 20:10:56,062 - INFO - 192.168.10.13 - - [05/Aug/2025 20:10:56] "GET /stats HTTP/1.1" 200 -
+2025-08-05 20:11:03,732 - INFO - 🚀 Starting scan for: https://owasp.org/www-project-juice-shop/
+2025-08-05 20:11:03,734 - INFO - 🚀 Starting comprehensive scan for: https://owasp.org/www-project-juice-shop/
+2025-08-05 20:11:03,737 - INFO - 📊 Progress 10%: 🔍 Starting port scan...
+2025-08-05 20:11:03,738 - INFO - Starting port scan for owasp.org
+2025-08-05 20:11:03,736 - INFO - 192.168.10.13 - - [05/Aug/2025 20:11:03] "POST /scan HTTP/1.1" 200 -
+2025-08-05 20:11:03,922 - INFO - Open port found: 80 (HTTP)
+2025-08-05 20:11:03,924 - INFO - Open port found: 8080 (HTTP Proxy)
+2025-08-05 20:11:03,924 - INFO - Open port found: 8443 (HTTPS Alt)
+2025-08-05 20:11:04,242 - INFO - Open port found: 443 (HTTPS)
+2025-08-05 20:11:05,766 - INFO - 192.168.10.13 - - [05/Aug/2025 20:11:05] "GET /scan/status/20250805_201103 HTTP/1.1" 200 -
+2025-08-05 20:11:05,769 - INFO - Port scan completed for owasp.org: 11 open ports found
+2025-08-05 20:11:05,770 - INFO - 📊 Progress 20%: ✅ Port scan completed. Found 11 open ports
+2025-08-05 20:11:05,770 - INFO - 📊 Progress 30%: 🤖 Starting AI-powered vulnerability analysis...
+2025-08-05 20:11:05,771 - INFO - Starting expert-level vulnerability scan for https://owasp.org/www-project-juice-shop/
+2025-08-05 20:11:06,429 - ERROR - Error accessing target URL: bad escape \C at position 7
+2025-08-05 20:11:06,429 - INFO - 📊 Progress 50%: ✅ Vulnerability scan completed. Found 0 potential vulnerabilities
+2025-08-05 20:11:06,429 - INFO - 📊 Progress 60%: 🔐 Starting brute force testing...
+2025-08-05 20:11:06,921 - INFO - Found 0 login forms on https://owasp.org/www-project-juice-shop/
+2025-08-05 20:11:06,921 - INFO - Brute force scan completed: {'total_forms_tested': 0, 'successful_logins': 0, 'failed_attempts': 0, 'success_rate': '0.00%'}
+2025-08-05 20:11:06,921 - INFO - 📊 Progress 70%: ✅ Brute force testing completed. Tested 0 combinations
+2025-08-05 20:11:06,921 - INFO - 📊 Progress 75%: 🧠 Starting NLP pattern analysis...
+2025-08-05 20:11:06,922 - INFO - NLP pattern extraction completed: {'total_patterns_found': 20, 'vulnerability_types': [], 'risk_levels': {}, 'technologies_detected': [], 'recommendations': ['Implement input validation and sanitization', 'Use parameterized queries for database operations', 'Enable proper error handling and logging', 'Implement security headers (CSP, X-Frame-Options)', 'Regular security assessments recommended']}
+2025-08-05 20:11:06,922 - INFO - 📊 Progress 85%: ✅ NLP pattern analysis completed
+2025-08-05 20:11:06,922 - INFO - 📊 Progress 87%: 🤖 Starting AI analysis and recommendations...
+2025-08-05 20:11:06,922 - INFO - LLM analysis completed successfully
+2025-08-05 20:11:06,922 - INFO - 📊 Progress 95%: ✅ AI analysis completed
+2025-08-05 20:11:06,923 - INFO - 📊 Progress 98%: 📝 Generating comprehensive PDF report...
+2025-08-05 20:11:07,028 - INFO - PDF report generated: reports/vulnerability_report_20250805_201103_20250805_201106.pdf
+2025-08-05 20:11:07,028 - INFO - 📊 Progress 100%: ✅ PDF report generated successfully
+2025-08-05 20:11:07,028 - INFO - 🎉 Scan 20250805_201103 completed successfully!
+2025-08-05 20:11:07,769 - INFO - 192.168.10.13 - - [05/Aug/2025 20:11:07] "GET /scan/status/20250805_201103 HTTP/1.1" 200 -
+2025-08-05 20:11:07,792 - INFO - 192.168.10.13 - - [05/Aug/2025 20:11:07] "GET /stats HTTP/1.1" 200 -
+2025-08-05 20:18:23,808 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.10.13:5000
+2025-08-05 20:18:23,809 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-05 20:18:23,809 - INFO -  * Restarting with stat
+2025-08-05 20:18:29,260 - WARNING -  * Debugger is active!
+2025-08-05 20:18:29,261 - INFO -  * Debugger PIN: 489-523-996
+2025-08-05 20:18:37,198 - INFO - 192.168.10.13 - - [05/Aug/2025 20:18:37] "GET / HTTP/1.1" 200 -
+2025-08-05 20:18:37,270 - INFO - 192.168.10.13 - - [05/Aug/2025 20:18:37] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-08-05 20:18:37,481 - INFO - 192.168.10.13 - - [05/Aug/2025 20:18:37] "GET /stats HTTP/1.1" 200 -
+2025-08-05 20:18:51,480 - INFO - 🚀 Starting scan for: https://owasp.org/www-project-juice-shop/
+2025-08-05 20:18:51,482 - INFO - 🚀 Starting comprehensive scan for: https://owasp.org/www-project-juice-shop/
+2025-08-05 20:18:51,484 - INFO - 192.168.10.13 - - [05/Aug/2025 20:18:51] "POST /scan HTTP/1.1" 200 -
+2025-08-05 20:18:51,486 - INFO - 📊 Progress 10%: 🔍 Starting port scan...
+2025-08-05 20:18:51,487 - INFO - Starting port scan for owasp.org
+2025-08-05 20:18:52,045 - INFO - Open port found: 80 (HTTP)
+2025-08-05 20:18:52,047 - INFO - Open port found: 8080 (HTTP Proxy)
+2025-08-05 20:18:52,049 - INFO - Open port found: 443 (HTTPS)
+2025-08-05 20:18:52,263 - INFO - Open port found: 8443 (HTTPS Alt)
+2025-08-05 20:18:53,514 - INFO - 192.168.10.13 - - [05/Aug/2025 20:18:53] "GET /scan/status/20250805_201851 HTTP/1.1" 200 -
+2025-08-05 20:18:53,875 - INFO - Port scan completed for owasp.org: 4 open ports found
+2025-08-05 20:18:53,876 - INFO - 📊 Progress 20%: ✅ Port scan completed. Found 4 open ports
+2025-08-05 20:18:53,876 - INFO - 📊 Progress 30%: 🤖 Starting AI-powered vulnerability analysis...
+2025-08-05 20:18:53,877 - INFO - Starting expert-level vulnerability scan for https://owasp.org/www-project-juice-shop/
+2025-08-05 20:18:54,877 - ERROR - Error accessing target URL: bad escape \C at position 7
+2025-08-05 20:18:55,324 - ERROR - Failed to access URL with fallback: bad escape \C at position 7
+2025-08-05 20:18:55,325 - INFO - 📊 Progress 50%: ✅ Vulnerability scan completed. Found 0 potential vulnerabilities
+2025-08-05 20:18:55,325 - INFO - 📊 Progress 60%: 🔐 Starting brute force testing...
+2025-08-05 20:18:55,325 - INFO - Starting brute force scan for https://owasp.org/www-project-juice-shop/
+2025-08-05 20:18:55,325 - INFO - Detecting login forms on https://owasp.org/www-project-juice-shop/
+2025-08-05 20:18:55,522 - INFO - 192.168.10.13 - - [05/Aug/2025 20:18:55] "GET /scan/status/20250805_201851 HTTP/1.1" 200 -
+2025-08-05 20:18:56,376 - INFO - Found 0 login forms on https://owasp.org/www-project-juice-shop/
+2025-08-05 20:18:56,376 - WARNING - No login forms detected
+2025-08-05 20:18:56,377 - INFO - 📊 Progress 70%: ✅ Brute force testing completed. Tested 0 combinations
+2025-08-05 20:18:56,377 - INFO - 📊 Progress 75%: 🧠 Starting NLP pattern analysis...
+2025-08-05 20:18:56,379 - INFO - NLP pattern extraction completed: {'total_patterns_found': 8, 'vulnerability_types': [], 'risk_levels': {}, 'technologies_detected': [], 'recommendations': ['Implement input validation and sanitization', 'Use parameterized queries for database operations', 'Enable proper error handling and logging', 'Implement security headers (CSP, X-Frame-Options)', 'Regular security assessments recommended']}
+2025-08-05 20:18:56,380 - INFO - 📊 Progress 85%: ✅ NLP pattern analysis completed
+2025-08-05 20:18:56,380 - INFO - 📊 Progress 87%: 🤖 Starting AI analysis and recommendations...
+2025-08-05 20:18:56,380 - INFO - LLM analysis completed successfully
+2025-08-05 20:18:56,380 - INFO - 📊 Progress 95%: ✅ AI analysis completed
+2025-08-05 20:18:56,381 - INFO - 📊 Progress 98%: 📝 Generating comprehensive PDF report...
+2025-08-05 20:18:56,504 - INFO - PDF report generated: reports/vulnerability_report_20250805_201851_20250805_201856.pdf
+2025-08-05 20:18:56,504 - INFO - 📊 Progress 100%: ✅ PDF report generated successfully
+2025-08-05 20:18:56,504 - INFO - 🎉 Scan 20250805_201851 completed successfully!
+2025-08-05 20:18:57,523 - INFO - 192.168.10.13 - - [05/Aug/2025 20:18:57] "GET /scan/status/20250805_201851 HTTP/1.1" 200 -
+2025-08-05 20:18:57,577 - INFO - 192.168.10.13 - - [05/Aug/2025 20:18:57] "GET /stats HTTP/1.1" 200 -
+2025-08-05 20:20:32,204 - INFO - 🚀 Starting scan for: http://testphp.vulnweb.com/
+2025-08-05 20:20:32,205 - INFO - 🚀 Starting comprehensive scan for: http://testphp.vulnweb.com/
+2025-08-05 20:20:32,206 - INFO - 192.168.10.13 - - [05/Aug/2025 20:20:32] "POST /scan HTTP/1.1" 200 -
+2025-08-05 20:20:32,206 - INFO - 📊 Progress 10%: 🔍 Starting port scan...
+2025-08-05 20:20:32,207 - INFO - Starting port scan for testphp.vulnweb.com
+2025-08-05 20:20:32,946 - INFO - Open port found: 80 (HTTP)
+2025-08-05 20:20:34,221 - INFO - Port scan completed for testphp.vulnweb.com: 5 open ports found
+2025-08-05 20:20:34,222 - INFO - 📊 Progress 20%: ✅ Port scan completed. Found 5 open ports
+2025-08-05 20:20:34,222 - INFO - 📊 Progress 30%: 🤖 Starting AI-powered vulnerability analysis...
+2025-08-05 20:20:34,223 - INFO - Starting expert-level vulnerability scan for http://testphp.vulnweb.com/
+2025-08-05 20:20:34,237 - INFO - 192.168.10.13 - - [05/Aug/2025 20:20:34] "GET /scan/status/20250805_202032 HTTP/1.1" 200 -
+2025-08-05 20:20:35,660 - ERROR - Error accessing target URL: bad escape \C at position 7
+2025-08-05 20:20:36,236 - INFO - 192.168.10.13 - - [05/Aug/2025 20:20:36] "GET /scan/status/20250805_202032 HTTP/1.1" 200 -
+2025-08-05 20:20:38,237 - INFO - 192.168.10.13 - - [05/Aug/2025 20:20:38] "GET /scan/status/20250805_202032 HTTP/1.1" 200 -
+2025-08-05 20:20:40,237 - INFO - 192.168.10.13 - - [05/Aug/2025 20:20:40] "GET /scan/status/20250805_202032 HTTP/1.1" 200 -
+2025-08-05 20:20:42,238 - INFO - 192.168.10.13 - - [05/Aug/2025 20:20:42] "GET /scan/status/20250805_202032 HTTP/1.1" 200 -
+2025-08-05 20:20:44,240 - INFO - 192.168.10.13 - - [05/Aug/2025 20:20:44] "GET /scan/status/20250805_202032 HTTP/1.1" 200 -
+2025-08-05 20:20:46,233 - INFO - 192.168.10.13 - - [05/Aug/2025 20:20:46] "GET /scan/status/20250805_202032 HTTP/1.1" 200 -
+2025-08-05 20:20:48,237 - INFO - 192.168.10.13 - - [05/Aug/2025 20:20:48] "GET /scan/status/20250805_202032 HTTP/1.1" 200 -
+2025-08-05 20:20:50,237 - INFO - 192.168.10.13 - - [05/Aug/2025 20:20:50] "GET /scan/status/20250805_202032 HTTP/1.1" 200 -
+2025-08-05 20:20:50,969 - ERROR - Failed to access URL with fallback: HTTPSConnectionPool(host='testphp.vulnweb.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x74f1c92d5510>, 'Connection to testphp.vulnweb.com timed out. (connect timeout=15)'))
+2025-08-05 20:20:50,969 - INFO - 📊 Progress 50%: ✅ Vulnerability scan completed. Found 0 potential vulnerabilities
+2025-08-05 20:20:50,970 - INFO - 📊 Progress 60%: 🔐 Starting brute force testing...
+2025-08-05 20:20:50,970 - INFO - Starting brute force scan for http://testphp.vulnweb.com/
+2025-08-05 20:20:50,971 - INFO - Detecting login forms on http://testphp.vulnweb.com/
+2025-08-05 20:20:52,238 - INFO - 192.168.10.13 - - [05/Aug/2025 20:20:52] "GET /scan/status/20250805_202032 HTTP/1.1" 200 -
+2025-08-05 20:20:52,733 - INFO - Found 0 login forms on http://testphp.vulnweb.com/
+2025-08-05 20:20:52,733 - WARNING - No login forms detected
+2025-08-05 20:20:52,734 - INFO - 📊 Progress 70%: ✅ Brute force testing completed. Tested 0 combinations
+2025-08-05 20:20:52,735 - INFO - 📊 Progress 75%: 🧠 Starting NLP pattern analysis...
+2025-08-05 20:20:52,737 - INFO - NLP pattern extraction completed: {'total_patterns_found': 9, 'vulnerability_types': [], 'risk_levels': {}, 'technologies_detected': [], 'recommendations': ['Implement input validation and sanitization', 'Use parameterized queries for database operations', 'Enable proper error handling and logging', 'Implement security headers (CSP, X-Frame-Options)', 'Regular security assessments recommended']}
+2025-08-05 20:20:52,737 - INFO - 📊 Progress 85%: ✅ NLP pattern analysis completed
+2025-08-05 20:20:52,737 - INFO - 📊 Progress 87%: 🤖 Starting AI analysis and recommendations...
+2025-08-05 20:20:52,738 - INFO - LLM analysis completed successfully
+2025-08-05 20:20:52,739 - INFO - 📊 Progress 95%: ✅ AI analysis completed
+2025-08-05 20:20:52,739 - INFO - 📊 Progress 98%: 📝 Generating comprehensive PDF report...
+2025-08-05 20:20:52,972 - INFO - PDF report generated: reports/vulnerability_report_20250805_202032_20250805_202052.pdf
+2025-08-05 20:20:52,973 - INFO - 📊 Progress 100%: ✅ PDF report generated successfully
+2025-08-05 20:20:52,973 - INFO - 🎉 Scan 20250805_202032 completed successfully!
+2025-08-05 20:20:54,239 - INFO - 192.168.10.13 - - [05/Aug/2025 20:20:54] "GET /scan/status/20250805_202032 HTTP/1.1" 200 -
+2025-08-05 20:20:54,279 - INFO - 192.168.10.13 - - [05/Aug/2025 20:20:54] "GET /stats HTTP/1.1" 200 -
+2025-08-05 22:29:01,247 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.10.13:5000
+2025-08-05 22:29:01,247 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-05 22:29:01,248 - INFO -  * Restarting with stat
+2025-08-05 22:29:03,677 - WARNING -  * Debugger is active!
+2025-08-05 22:29:03,678 - INFO -  * Debugger PIN: 489-523-996
+2025-08-05 22:31:18,052 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.10.13:5000
+2025-08-05 22:31:18,052 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-05 22:31:18,053 - INFO -  * Restarting with stat
+2025-08-05 22:31:21,536 - WARNING -  * Debugger is active!
+2025-08-05 22:31:21,537 - INFO -  * Debugger PIN: 489-523-996
+2025-08-05 22:32:28,156 - INFO - 127.0.0.1 - - [05/Aug/2025 22:32:28] "GET / HTTP/1.1" 200 -
+2025-08-05 22:32:28,234 - INFO - 127.0.0.1 - - [05/Aug/2025 22:32:28] "GET /static/script.js HTTP/1.1" 200 -
+2025-08-05 22:32:28,750 - INFO - 127.0.0.1 - - [05/Aug/2025 22:32:28] "GET /stats HTTP/1.1" 200 -
+2025-08-05 22:32:29,047 - INFO - 127.0.0.1 - - [05/Aug/2025 22:32:29] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-05 22:34:49,041 - INFO - 🚀 Starting scan for: https://flexstudent.nu.edu.pk/Login
+2025-08-05 22:34:49,043 - INFO - 🚀 Starting comprehensive scan for: https://flexstudent.nu.edu.pk/Login
+2025-08-05 22:34:49,046 - INFO - 127.0.0.1 - - [05/Aug/2025 22:34:49] "POST /scan HTTP/1.1" 200 -
+2025-08-05 22:34:49,046 - INFO - 📊 Progress 10%: 🔍 Starting port scan...
+2025-08-05 22:34:49,048 - INFO - Starting port scan for flexstudent.nu.edu.pk
+2025-08-05 22:34:49,225 - INFO - Open port found: 80 (HTTP)
+2025-08-05 22:34:51,091 - INFO - 127.0.0.1 - - [05/Aug/2025 22:34:51] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:34:51,167 - INFO - Open port found: 443 (HTTPS)
+2025-08-05 22:34:51,170 - INFO - Open port found: 3389 (RDP)
+2025-08-05 22:34:51,173 - INFO - Port scan completed for flexstudent.nu.edu.pk: 3 open ports found
+2025-08-05 22:34:51,174 - INFO - 📊 Progress 20%: ✅ Port scan completed. Found 3 open ports
+2025-08-05 22:34:51,175 - INFO - 📊 Progress 30%: 🤖 Starting AI-powered vulnerability analysis...
+2025-08-05 22:34:51,176 - INFO - Starting expert-level vulnerability scan for https://flexstudent.nu.edu.pk/Login
+2025-08-05 22:34:51,656 - ERROR - Error accessing target URL: bad escape \C at position 7
+2025-08-05 22:34:52,492 - ERROR - Failed to access URL with fallback: bad escape \C at position 7
+2025-08-05 22:34:52,493 - INFO - 📊 Progress 50%: ✅ Vulnerability scan completed. Found 0 potential vulnerabilities
+2025-08-05 22:34:52,493 - INFO - 📊 Progress 60%: 🔐 Starting brute force testing...
+2025-08-05 22:34:52,494 - INFO - Starting brute force scan for https://flexstudent.nu.edu.pk/Login
+2025-08-05 22:34:52,494 - INFO - Detecting login forms on https://flexstudent.nu.edu.pk/Login
+2025-08-05 22:34:53,085 - INFO - 127.0.0.1 - - [05/Aug/2025 22:34:53] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:34:53,656 - INFO - Found login form: https://flexstudent.nu.edu.pk/Login/login
+2025-08-05 22:34:53,659 - INFO - Found login form: https://flexstudent.nu.edu.pk/Login/ForgotPassword
+2025-08-05 22:34:53,661 - INFO - Found 2 login forms on https://flexstudent.nu.edu.pk/Login
+2025-08-05 22:34:53,661 - INFO - Testing login form: https://flexstudent.nu.edu.pk/Login/login
+2025-08-05 22:34:53,663 - INFO - Testing 403 credential combinations
+2025-08-05 22:34:55,088 - INFO - 127.0.0.1 - - [05/Aug/2025 22:34:55] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:34:57,082 - INFO - 127.0.0.1 - - [05/Aug/2025 22:34:57] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:34:59,084 - INFO - 127.0.0.1 - - [05/Aug/2025 22:34:59] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:01,082 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:01] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:03,083 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:03] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:05,086 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:05] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:07,082 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:07] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:09,085 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:09] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:11,082 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:11] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:13,080 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:13] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:15,084 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:15] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:17,089 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:17] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:19,083 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:19] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:21,083 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:21] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:23,083 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:23] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:25,121 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:25] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:27,087 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:27] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:29,085 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:29] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:31,086 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:31] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:32,730 - INFO - Brute force completed: 0 successful logins out of 50 attempts
+2025-08-05 22:35:32,731 - INFO - Testing login form: https://flexstudent.nu.edu.pk/Login/ForgotPassword
+2025-08-05 22:35:32,733 - INFO - Testing 403 credential combinations
+2025-08-05 22:35:33,083 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:33] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:35,093 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:35] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:37,083 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:37] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:39,084 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:39] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:41,092 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:41] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:43,083 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:43] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:45,089 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:45] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:47,084 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:47] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:49,085 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:49] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:51,084 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:51] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:53,085 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:53] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:55,086 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:55] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:57,084 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:57] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:35:59,087 - INFO - 127.0.0.1 - - [05/Aug/2025 22:35:59] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:36:01,086 - INFO - 127.0.0.1 - - [05/Aug/2025 22:36:01] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:36:03,086 - INFO - 127.0.0.1 - - [05/Aug/2025 22:36:03] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:36:04,993 - INFO - Brute force completed: 0 successful logins out of 50 attempts
+2025-08-05 22:36:04,993 - INFO - Brute force scan completed: {'total_forms_tested': 2, 'successful_logins': [], 'failed_attempts': 100, 'success_rate': '0.00%', 'forms_analyzed': [{'form_action': 'https://flexstudent.nu.edu.pk/Login/login', 'method': 'POST', 'attempts_made': 50, 'successful_logins': [], 'failed_attempts': 50, 'blocked': False, 'timeout': False, 'success_rate': '0.00%'}, {'form_action': 'https://flexstudent.nu.edu.pk/Login/ForgotPassword', 'method': 'POST', 'attempts_made': 50, 'successful_logins': [], 'failed_attempts': 50, 'blocked': False, 'timeout': False, 'success_rate': '0.00%'}]}
+2025-08-05 22:36:04,994 - INFO - 📊 Progress 70%: ✅ Brute force testing completed. Tested 0 combinations
+2025-08-05 22:36:04,995 - INFO - 📊 Progress 75%: 🧠 Starting NLP pattern analysis...
+2025-08-05 22:36:04,997 - INFO - NLP pattern extraction completed: {'total_patterns_found': 4, 'vulnerability_types': [], 'risk_levels': {}, 'technologies_detected': [], 'recommendations': ['Implement input validation and sanitization', 'Use parameterized queries for database operations', 'Enable proper error handling and logging', 'Implement security headers (CSP, X-Frame-Options)', 'Regular security assessments recommended']}
+2025-08-05 22:36:04,998 - INFO - 📊 Progress 85%: ✅ NLP pattern analysis completed
+2025-08-05 22:36:04,998 - INFO - 📊 Progress 87%: 🤖 Starting AI analysis and recommendations...
+2025-08-05 22:36:04,999 - INFO - LLM analysis completed successfully
+2025-08-05 22:36:05,000 - INFO - 📊 Progress 95%: ✅ AI analysis completed
+2025-08-05 22:36:05,001 - INFO - 📊 Progress 98%: 📝 Generating comprehensive PDF report...
+2025-08-05 22:36:05,106 - INFO - 127.0.0.1 - - [05/Aug/2025 22:36:05] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:36:05,249 - INFO - PDF report generated: reports/vulnerability_report_20250805_223449_20250805_223605.pdf
+2025-08-05 22:36:05,250 - INFO - 📊 Progress 100%: ✅ PDF report generated successfully
+2025-08-05 22:36:05,251 - INFO - 🎉 Scan 20250805_223449 completed successfully!
+2025-08-05 22:36:07,087 - INFO - 127.0.0.1 - - [05/Aug/2025 22:36:07] "GET /scan/status/20250805_223449 HTTP/1.1" 200 -
+2025-08-05 22:36:07,145 - INFO - 127.0.0.1 - - [05/Aug/2025 22:36:07] "GET /stats HTTP/1.1" 200 -
+2025-08-05 23:20:09,894 - INFO - 🚀 Starting scan for: https://flexstudent.nu.edu.pk/Login
+2025-08-05 23:20:09,895 - INFO - 🚀 Starting comprehensive scan for: https://flexstudent.nu.edu.pk/Login
+2025-08-05 23:20:09,895 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:09] "POST /scan HTTP/1.1" 200 -
+2025-08-05 23:20:09,896 - INFO - 📊 Progress 10%: 🔍 Starting port scan...
+2025-08-05 23:20:09,896 - INFO - Starting port scan for flexstudent.nu.edu.pk
+2025-08-05 23:20:10,198 - INFO - Open port found: 80 (HTTP)
+2025-08-05 23:20:11,912 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:11] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:12,049 - INFO - Open port found: 443 (HTTPS)
+2025-08-05 23:20:12,055 - INFO - Open port found: 3389 (RDP)
+2025-08-05 23:20:12,057 - INFO - Port scan completed for flexstudent.nu.edu.pk: 6 open ports found
+2025-08-05 23:20:12,058 - INFO - 📊 Progress 20%: ✅ Port scan completed. Found 6 open ports
+2025-08-05 23:20:12,059 - INFO - 📊 Progress 30%: 🤖 Starting AI-powered vulnerability analysis...
+2025-08-05 23:20:12,059 - INFO - Starting expert-level vulnerability scan for https://flexstudent.nu.edu.pk/Login
+2025-08-05 23:20:13,911 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:13] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:15,915 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:15] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:16,003 - ERROR - Error accessing target URL: bad escape \C at position 7
+2025-08-05 23:20:17,914 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:17] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:19,378 - ERROR - Failed to access URL with fallback: bad escape \C at position 7
+2025-08-05 23:20:19,378 - INFO - 📊 Progress 50%: ✅ Vulnerability scan completed. Found 0 potential vulnerabilities
+2025-08-05 23:20:19,379 - INFO - 📊 Progress 60%: 🔐 Starting brute force testing...
+2025-08-05 23:20:19,379 - INFO - Starting brute force scan for https://flexstudent.nu.edu.pk/Login
+2025-08-05 23:20:19,380 - INFO - Detecting login forms on https://flexstudent.nu.edu.pk/Login
+2025-08-05 23:20:19,914 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:19] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:21,512 - INFO - Found login form: https://flexstudent.nu.edu.pk/Login/login
+2025-08-05 23:20:21,513 - INFO - Found login form: https://flexstudent.nu.edu.pk/Login/ForgotPassword
+2025-08-05 23:20:21,514 - INFO - Found 2 login forms on https://flexstudent.nu.edu.pk/Login
+2025-08-05 23:20:21,514 - INFO - Testing login form: https://flexstudent.nu.edu.pk/Login/login
+2025-08-05 23:20:21,515 - INFO - Testing 403 credential combinations
+2025-08-05 23:20:21,917 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:21] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:23,913 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:23] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:25,917 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:25] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:27,915 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:27] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:29,913 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:29] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:31,912 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:31] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:33,923 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:33] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:35,914 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:35] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:37,913 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:37] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:39,912 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:39] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:41,916 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:41] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:43,913 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:43] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:45,916 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:45] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:47,912 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:47] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:49,913 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:49] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:51,911 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:51] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:53,914 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:53] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:55,916 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:55] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:57,914 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:57] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:20:59,913 - INFO - 127.0.0.1 - - [05/Aug/2025 23:20:59] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:00,876 - INFO - Brute force completed: 0 successful logins out of 50 attempts
+2025-08-05 23:21:00,876 - INFO - Testing login form: https://flexstudent.nu.edu.pk/Login/ForgotPassword
+2025-08-05 23:21:00,877 - INFO - Testing 403 credential combinations
+2025-08-05 23:21:01,913 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:01] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:03,914 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:03] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:05,915 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:05] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:07,914 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:07] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:09,914 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:09] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:11,915 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:11] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:13,912 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:13] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:15,915 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:15] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:17,912 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:17] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:19,914 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:19] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:21,913 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:21] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:23,913 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:23] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:25,912 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:25] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:27,911 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:27] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:29,913 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:29] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:31,915 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:31] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:33,914 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:33] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:35,915 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:35] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:37,914 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:37] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:39,912 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:39] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:41,912 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:41] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:42,865 - INFO - Brute force completed: 0 successful logins out of 50 attempts
+2025-08-05 23:21:42,866 - INFO - Brute force scan completed: {'total_forms_tested': 2, 'successful_logins': [], 'failed_attempts': 100, 'success_rate': '0.00%', 'forms_analyzed': [{'form_action': 'https://flexstudent.nu.edu.pk/Login/login', 'method': 'POST', 'attempts_made': 50, 'successful_logins': [], 'failed_attempts': 50, 'blocked': False, 'timeout': False, 'success_rate': '0.00%'}, {'form_action': 'https://flexstudent.nu.edu.pk/Login/ForgotPassword', 'method': 'POST', 'attempts_made': 50, 'successful_logins': [], 'failed_attempts': 50, 'blocked': False, 'timeout': False, 'success_rate': '0.00%'}]}
+2025-08-05 23:21:42,871 - INFO - 📊 Progress 70%: ✅ Brute force testing completed. Tested 0 combinations
+2025-08-05 23:21:42,871 - INFO - 📊 Progress 75%: 🧠 Starting NLP pattern analysis...
+2025-08-05 23:21:42,872 - INFO - NLP pattern extraction completed: {'total_patterns_found': 8, 'vulnerability_types': [], 'risk_levels': {}, 'technologies_detected': [], 'recommendations': ['Implement input validation and sanitization', 'Use parameterized queries for database operations', 'Enable proper error handling and logging', 'Implement security headers (CSP, X-Frame-Options)', 'Regular security assessments recommended']}
+2025-08-05 23:21:42,873 - INFO - 📊 Progress 85%: ✅ NLP pattern analysis completed
+2025-08-05 23:21:42,874 - INFO - 📊 Progress 87%: 🤖 Starting AI analysis and recommendations...
+2025-08-05 23:21:42,875 - INFO - LLM analysis completed successfully
+2025-08-05 23:21:42,875 - INFO - 📊 Progress 95%: ✅ AI analysis completed
+2025-08-05 23:21:42,875 - INFO - 📊 Progress 98%: 📝 Generating comprehensive PDF report...
+2025-08-05 23:21:43,021 - INFO - PDF report generated: reports/vulnerability_report_20250805_232009_20250805_232142.pdf
+2025-08-05 23:21:43,021 - INFO - 📊 Progress 100%: ✅ PDF report generated successfully
+2025-08-05 23:21:43,022 - INFO - 🎉 Scan 20250805_232009 completed successfully!
+2025-08-05 23:21:43,910 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:43] "GET /scan/status/20250805_232009 HTTP/1.1" 200 -
+2025-08-05 23:21:43,931 - INFO - 127.0.0.1 - - [05/Aug/2025 23:21:43] "GET /stats HTTP/1.1" 200 -
+2025-08-12 21:04:50,346 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.10.13:5000
+2025-08-12 21:04:50,348 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-12 21:04:50,351 - INFO -  * Restarting with stat
+2025-08-12 21:04:53,165 - WARNING -  * Debugger is active!
+2025-08-12 21:04:53,170 - INFO -  * Debugger PIN: 489-523-996
+2025-08-12 21:04:53,208 - ERROR - 192.168.10.13 - - [12/Aug/2025 21:04:53] code 400, message Bad request version ('SÁ&X±\x93\x99\x99ïewëPÞ\x98-\xadæN]õnR©01~µë\x82r\x00')
+2025-08-12 21:04:53,208 - INFO - 192.168.10.13 - - [12/Aug/2025 21:04:53] "[31m[1m\x16\x03\x01\x07\x00\x01\x00\x06ü\x03\x03\x11*\x0bå³\x94p÷±õ\x08(t\x82fHm­ü¡\x85V¹\x0d\x88\x9bT±),ñi \x85SÁ&X±\x93\x99\x99ïewëPÞ\x98-­æN]õnR©01~µë\x82r\x00 [0m" 400 -
+2025-08-12 21:04:53,210 - ERROR - 192.168.10.13 - - [12/Aug/2025 21:04:53] code 400, message Bad request version ('ON')
+2025-08-12 21:04:53,211 - INFO - 192.168.10.13 - - [12/Aug/2025 21:04:53] "[31m[1m\x16\x03\x01\x07\x00\x01\x00\x06ü\x03\x03¾­×F\x9f\x0dcúà\x89Â â_þ³"ÐØÉiÍàx?\x95²8^ÅIk uµËý\x9aY¥y\x8a¿gäYàübj¨ÁEÛDt\x97\x09\x1a|Aªxö5\x00 \x8a\x8a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x93ªª\x00\x00\x00+\x00\x07\x06jj\x03\x04\x03\x03\x003\x04ï\x04íjj\x00\x01\x00\x11ì\x04À·@o·ì\x05\x9e\x0c¿Ú P²lxKPK´ðÎ\x08r\x86/VËãÄ#YK\x87\x90ü¥1¢¹ÅI£Àj\x1bÉ¢hê\x13Â=\x00!w6\x1aö©À©\x87\x0dm+v\x91\x12\x05g\x81²E:¡g'1\x9c\x09ON[0m" 400 -
+2025-08-12 21:04:54,904 - INFO - 192.168.10.13 - - [12/Aug/2025 21:04:54] "GET / HTTP/1.1" 200 -
+2025-08-12 21:04:55,011 - INFO - 192.168.10.13 - - [12/Aug/2025 21:04:55] "GET /static/script.js HTTP/1.1" 200 -
+2025-08-12 21:04:55,774 - INFO - 192.168.10.13 - - [12/Aug/2025 21:04:55] "GET /stats HTTP/1.1" 200 -
+2025-08-12 21:04:56,061 - INFO - 192.168.10.13 - - [12/Aug/2025 21:04:56] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-12 21:05:47,329 - INFO - 🚀 Starting scan for: https://flexstudent.nu.edu.pk/Login
+2025-08-12 21:05:47,330 - INFO - 🚀 Starting comprehensive scan for: https://flexstudent.nu.edu.pk/Login
+2025-08-12 21:05:47,332 - INFO - 192.168.10.13 - - [12/Aug/2025 21:05:47] "POST /scan HTTP/1.1" 200 -
+2025-08-12 21:05:47,333 - INFO - 📊 Progress 10%: 🔍 Starting port scan...
+2025-08-12 21:05:47,334 - INFO - Starting port scan for flexstudent.nu.edu.pk
+2025-08-12 21:05:47,473 - INFO - Open port found: 80 (HTTP)
+2025-08-12 21:05:49,370 - INFO - 192.168.10.13 - - [12/Aug/2025 21:05:49] "GET /scan/status/20250812_210547 HTTP/1.1" 200 -
+2025-08-12 21:05:49,414 - INFO - Open port found: 443 (HTTPS)
+2025-08-12 21:05:49,421 - INFO - Open port found: 3389 (RDP)
+2025-08-12 21:05:49,422 - INFO - Port scan completed for flexstudent.nu.edu.pk: 3 open ports found
+2025-08-12 21:05:49,423 - INFO - 📊 Progress 20%: ✅ Port scan completed. Found 3 open ports
+2025-08-12 21:05:49,423 - INFO - 📊 Progress 30%: 🤖 Starting AI-powered vulnerability analysis...
+2025-08-12 21:05:49,424 - INFO - Starting expert-level vulnerability scan for https://flexstudent.nu.edu.pk/Login
+2025-08-12 21:05:50,263 - ERROR - Error accessing target URL: bad escape \C at position 7
+2025-08-12 21:05:51,153 - ERROR - Failed to access URL with fallback: bad escape \C at position 7
+2025-08-12 21:05:51,154 - INFO - 📊 Progress 50%: ✅ Vulnerability scan completed. Found 0 potential vulnerabilities
+2025-08-12 21:05:51,154 - INFO - 📊 Progress 60%: 🔐 Starting brute force testing...
+2025-08-12 21:05:51,155 - INFO - Starting brute force scan for https://flexstudent.nu.edu.pk/Login
+2025-08-12 21:05:51,155 - INFO - Detecting login forms on https://flexstudent.nu.edu.pk/Login
+2025-08-12 21:05:51,367 - INFO - 192.168.10.13 - - [12/Aug/2025 21:05:51] "GET /scan/status/20250812_210547 HTTP/1.1" 200 -
+2025-08-12 21:05:52,129 - INFO - Found login form: https://flexstudent.nu.edu.pk/Login/login
+2025-08-12 21:05:52,130 - INFO - Found login form: https://flexstudent.nu.edu.pk/Login/ForgotPassword
+2025-08-12 21:05:52,131 - INFO - Found 2 login forms on https://flexstudent.nu.edu.pk/Login
+2025-08-12 21:05:52,131 - INFO - Testing login form: https://flexstudent.nu.edu.pk/Login/login
+2025-08-12 21:05:52,132 - INFO - Testing 403 credential combinations
+2025-08-12 21:05:53,363 - INFO - 192.168.10.13 - - [12/Aug/2025 21:05:53] "GET /scan/status/20250812_210547 HTTP/1.1" 200 -
+2025-08-12 21:05:55,368 - INFO - 192.168.10.13 - - [12/Aug/2025 21:05:55] "GET /scan/status/20250812_210547 HTTP/1.1" 200 -
+2025-08-12 21:05:57,367 - INFO - 192.168.10.13 - - [12/Aug/2025 21:05:57] "GET /scan/status/20250812_210547 HTTP/1.1" 200 -
+2025-08-12 21:05:59,370 - INFO - 192.168.10.13 - - [12/Aug/2025 21:05:59] "GET /scan/status/20250812_210547 HTTP/1.1" 200 -
